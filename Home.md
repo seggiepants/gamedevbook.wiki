@@ -6,7 +6,7 @@ I figure if I can get a book done with the PC/Pi, I can port it over to the Swit
 
 Since I really need to get better at JavaScript I am mirroring the examples there as well. I might put them up on my personal blog at some point.
 
-Ideally I would like to port the book to several languages such as: SmileBasic (it is coming to the Switch too, and I can use the 3DS version in the meantime), Python, Processing/P5 JS, C#, C++ (maybe with SDL), Lua using Love2D (maybe). If I did that, this would end up more a Rosetta stone of wimpy game programming, so that might be a bit silly.
+Ideally I would like to port the book to several languages such as: SmileBasic (it is coming to the Switch too, and I can use the 3DS version in the meantime), JavaScript, Python, Processing/P5 JS, C#, C++ (maybe with SDL), Lua using Love2D (maybe). If I did that, this would end up more a Rosetta stone of wimpy game programming, so that might be a bit silly.
 
 Programs I have so far:
 * Hello World: Default first program
