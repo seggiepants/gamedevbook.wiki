@@ -1,5 +1,20 @@
 Welcome to the gamedevbook wiki! This is the wiki for my game development book.
 
+**REORG**
+Sorry, but this project is in limbo right now. Truthfully it has been for a while. Nebulous statements about what kind of language it was and unending delays put it on the back burner. 
+
+Now, however, Fuze4 (I think that's the current name) is out. Unfortunately I am less than pleased. If you look at the code in this repository, it is all text based. Fuze4 doesn't have a working text console. Lines do not wrap, and the screen doesn't scroll when you write past the end of a screen. Add in various stack overflow errors, broken keyboard support, painful to look at keyword highlighting, an inconsistent api with lots of missing or to be added functionality (you can set the cursor location but not read it for example) and a few help file problems, and well I think I am done. 
+
+I bought a switch for this program. I waited a year past the original expected release date. I paid $40. In return I got something in an incomplete alpha state. In one of their demo programs you can crash the demo by falling in a pit.
+
+They might get things in working order in a year or so, but by then my idea will no longer have an audience. 
+
+So I haven't decided yet, should I cancel this or reorganize and point my efforts at a different language? 
+
+I did want something a teen could use without installing a bunch of stuff on a parents computer they didn't have free access to.
+
+Here is the original idea: 
+
 The idea is that FuzeBasic is coming to the Nintendo Switch. There is also a version of Raspberry Pi and Windows.
 
 I figure if I can get a book done with the PC/Pi, I can port it over to the Switch with few problems. Then I could have one of the few (perhaps only) game development book for the Switch for new/intermediate coders. It should start with a bunch of text example and move along from there into graphics/sprites, and maybe 3D.
