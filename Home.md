@@ -28,6 +28,7 @@ Programs I have so far:
 * Hello World: Default first program
 * Number Guess: Guess the number and a sort of reference card.
 * Word Jumble: Unscramble a word. (Decided on this instead of Hangman, everyone does Hangman).
+* Hangman: I still made Hangman anyway. The JavaScript version is rather nice.
 * Silly Story: Mad-libs style word replacing nonsense story generator.
 * Monty Hall: Plant in the idea of simulation with a computer.
 
