@@ -1,7 +1,8 @@
 Welcome to the gamedevbook wiki! This is the wiki for my game development book.
 
 **REORG**
-Sorry, but this project is in limbo right now. Truthfully it has been for a while. Nebulous statements about what kind of language it was and unending delays put it on the back burner. 
+
+Sorry, but this project is in limbo right now. Truthfully it has been for a while. Nebulous statements about what kind of language Fuze 4 Nintendo Switch was and unending delays put it on the back burner. 
 
 Now, however, Fuze4 (I think that's the current name) is out. Unfortunately I am less than pleased. If you look at the code in this repository, it is all text based. Fuze4 doesn't have a working text console. Lines do not wrap, and the screen doesn't scroll when you write past the end of a screen. Add in various stack overflow errors, broken keyboard support, painful to look at keyword highlighting, an inconsistent api with lots of missing or to be added functionality (you can set the cursor location but not read it for example) and a few help file problems, and well I think I am done. 
 
