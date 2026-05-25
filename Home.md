@@ -4,7 +4,7 @@ That makes things tricky. I think [replit](https://replit.com/) went all-in on A
 
 I also want to try writing the book with [reStructuredText](https://en.wikipedia.org/wiki/ReStructuredText) and/or [Markdown](https://en.wikipedia.org/wiki/Markdown) using [Sphinx](https://www.sphinx-doc.org/en/master/), or [jupyter book](https://jupyterbook.org/). I might try jupyter book first since I quite like [Jupyter Notebook](https://jupyter.org/). This should make it more git-friendly. I might be able to make it automatically build the book when I check things in if I set things up just right.
 
-Chapter Ideas
+### Chapter Ideas
 * Introduction to HTML (maybe a bit of CSS too).
 
   * Hello World in HTML
@@ -44,6 +44,8 @@ Chapter Ideas
   * Uploading files to editor then loading from javascript.
   * Images
   * Audio
+
+### Other Topics
 * Fractals/Simulation
 
   * Game of Life
