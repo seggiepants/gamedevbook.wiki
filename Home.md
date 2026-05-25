@@ -1,47 +1,114 @@
-Welcome to the gamedevbook wiki! This is the wiki for my game development book.
+I want to make a game development book. I do want it to be something that a teen can start coding with. I also want them to be able to use it, on a computer they don't have admin access to (so no install required). Ideally it should work on a Chromebook assuming schools still use those. It should take them through the basics of programming up through making a handful of games starting with text based and moving up to 2D and maybe 3D. Finally deploying it to the web (maybe through [itch.io](https://itch.io/)) to share with their friends.
 
-**REORG**
+That makes things tricky. I think [replit](https://replit.com/) went all-in on AI, and [glitch](https://blog.glitch.com/) died. So they are no-longer a good idea. [CodePen.io](https://codepen.io) would probably work. However, I think I might want to try [P5.js](https://p5js.org/). The [Coding Train](https://thecodingtrain.com/) on [youtube](https://www.youtube.com/c/TheCodingTrain/videos) uses it and makes it look capable. There is also the [p5.js Web Editor](https://editor.p5js.org/) which would allow people to code without installing anything and show off their creations to their friends with a link. It is also a little more game-centered than codepen.io. If I do use p5.js I will need to rethink the beginning of the book as I won't have a console.
 
-Sorry, but this project is in limbo right now. Truthfully it has been for a while. Nebulous statements about what kind of language Fuze 4 Nintendo Switch was and unending delays put it on the back burner. 
+I also want to try writing the book with [reStructuredText](https://en.wikipedia.org/wiki/ReStructuredText) and/or [Markdown](https://en.wikipedia.org/wiki/Markdown) using [Sphinx](https://www.sphinx-doc.org/en/master/), or [jupyter book](https://jupyterbook.org/). I might try jupyter book first since I quite like [Jupyter Notebook](https://jupyter.org/). This should make it more git-friendly. I might be able to make it automatically build the book when I check things in if I set things up just right.
 
-Now, however, Fuze4 (I think that's the current name) is out. Unfortunately I am less than pleased. If you look at the code in this repository, it is all text based. Fuze4 doesn't have a working text console. Lines do not wrap, and the screen doesn't scroll when you write past the end of a screen. Add in various stack overflow errors, broken keyboard support, painful to look at keyword highlighting, an inconsistent api with lots of missing or to be added functionality (you can set the cursor location but not read it for example) and a few help file problems, and well I think I am done. 
+Chapter Ideas
+* Introduction to HTML (maybe a bit of CSS too).
 
-I bought a switch for this program. I waited a year past the original expected release date. I paid $40. In return I got something in an incomplete alpha state. In one of their demo programs you can crash the demo by falling in a pit.
+  * Hello World in HTML
+  * Choose your own adventure
+  * Tags HTML, HEAD, BODY, P, B, I (use CSS for B, I), DIV, SPAN, A, etc.
+  * Class and ID
+  * Link in Javascript and CSS 
+* Introduction to JavaScript
 
-They might get things in working order in a year or so, but by then my idea will no longer have an audience. 
+  * Hello World in Javascript (Console vs Add a Element)
+  * Math Operations + - * / % type conversion
+  * Number bases Binary, Decimal, Hexidecimal (color codes)
+  * Boolean operations AND, OR, NOT, (XOR?) (Bitwise)
+  * Data Types numbers integer/floating point, strings, booleans
+  * Variables
+  * IF statements
+  * For, For of, .forEach, While, Do .. While
+  * Functions
+    * Fahrenheit to/from Celsius
+    * Recursion
+  * JSON objects
+  * Lambda Functions
+  * Promises
+  * Require vs Import
+  * Higher order functions
+  * liveServer (run a local server - maybe repeat some examples in p5.js)(CORS)
+  * getElementById/getElementByClass
+  * createElement/removeChild
+  * input text/button/list, etc.
+  * Alert/Confirm/Prompt
+  * 
+* Introduction to P5.js
 
-So I haven't decided yet, should I cancel this or reorganize and point my efforts at a different language? 
+  * Setup an account
+  * Hello World in P5.js
+  * Lines/Bubbles
+  * Uploading files to editor then loading from javascript.
+  * Images
+  * Audio
+* Fractals/Simulation
 
-I did want something a teen could use without installing a bunch of stuff on a parents computer they didn't have free access to.
+  * Game of Life
+  * Sierpenski Triangle
+  * Dragon Curve
+  * L-Systems
+  * Mandelbrot
+  * Julia
+  * Koch Snowflake
+* Computing Topics
 
-Here is the original idea: 
+  * Binary Tree (for BSP tree or maybe quad tree) or generating a random dungeon in a roguelike
+  * Recursion
+  * Sorting (draw back to front)
+  * Shaders?
+  * Simulation/Physics
+  * Maze Generation
+  * A* search (path finding)
 
-The idea is that FuzeBasic is coming to the Nintendo Switch. There is also a version of Raspberry Pi and Windows.
+* Game topics
 
-I figure if I can get a book done with the PC/Pi, I can port it over to the Switch with few problems. Then I could have one of the few (perhaps only) game development book for the Switch for new/intermediate coders. It should start with a bunch of text example and move along from there into graphics/sprites, and maybe 3D.
+  * Sprite, Sprite Animation
+  * Tile Map
+  * Audio SFX/Music [jsfxr](https://sfxr.me/)
+  * 3D Models?
+  * Circle-Circle or Axis Aligned Bounding Box collision
+  * Picking (choose a unit)
+  * Walkable areas (triangle intersection, waypoints)
 
-Since I really need to get better at JavaScript I am mirroring the examples there as well. I might put them up on my personal blog at some point.
+### Game Ideas
+I probably can only do a few of these.
+* Guess the number
+* Hangman
+* Gorillas.bas, Worms, Artillery (physics)
+* Snake
+* Combat!
+* Maze man / Pac Man
+* Small text adventure
+  * Data driven load json object(s) from file with room information
+* Upgrade small text adventure with a GUI, inventory window (with drag/drop), and pictures
+* Upgrade again until we have something [Day of the Tentacle](https://en.wikipedia.org/wiki/Day_of_the_Tentacle)-ish
+  * Walk to, queueing commands.
+* Side branch and make it use a overhead/side view with a tile map.
+* Upgrade the side branch to have something zelda/pokemon-ish
+* Side branch the side branch to make a 2d platformer (Single screen like Tumble Pop/Bubble Bobble or Scrolling like Mario/Sonic)
+* Tic-Tac-Toe/Checkers with Alpha Beta Pruning 
+* Tetris/Columns (probably columns -- what about puyo pop)
+* Space Invaders
+* Upgrade to Galaga
+* Upgrade to Raiden/Gradius
+* Roguelike
+* Breakout/Pong/Arkanoid
+* With [Speech Synthesis](https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis) working I could make a Berzerk clone (Robo-Cat Dungeon).
+* 3D - Racing Game or Flight Simulator (afterburner or outrun)
+* Raycaster (mix with 3D textured polygons maybe) Doom/Wolfenstein
 
-Ideally I would like to port the book to several languages such as: SmileBasic (it is coming to the Switch too, and I can use the 3DS version in the meantime), JavaScript, Python, Processing/P5 JS, C#, C++ (maybe with SDL), Lua using Love2D (maybe). If I did that, this would end up more a Rosetta stone of wimpy game programming, so that might be a bit silly.
+Ideally I would like to port the book to several languages such as JavaScript/TypeScript, Python, C#, C++ (maybe with SDL), Lua using Love2D (maybe). If I did that, this would end up more a Rosetta stone of wimpy game programming, so that might be a bit silly.
 
-Programs I have so far:
+I pre-wrote some sample programs in Javascript and Fuze years ago, they may or may not be used.
 * Hello World: Default first program
 * Number Guess: Guess the number and a sort of reference card.
 * Word Jumble: Unscramble a word. (Decided on this instead of Hangman, everyone does Hangman).
 * Hangman: I still made Hangman anyway. The JavaScript version is rather nice.
 * Silly Story: Mad-libs style word replacing nonsense story generator.
 * Monty Hall: Plant in the idea of simulation with a computer.
-
-Planned Ideas:
-* Branching Adventure Story: Basically a Choose your own adventure book. You could do this in html with no coding.
-* Small Text Adventure: Go North, Get Lamp, etc.
-* Tic-Tac-Toe using Alpha Beta Search (overkill but otherwise tic-tac-toe has been done to death).
-* Soduku: I made a version a while back, I should port it over.
-* Lines: Draw a bunch of lines on screen, kind of a hello graphics.
-* Two-Player Pong or Breakout, or maybe a Combat! clone.
-* A columns clone: Tetris is too litigous.
-* Robo-Cat Dungeon: A berzerk clone with Robot Cats and a Space Mouse. The Switch version is suppose to have text synthesis I want to try out.
-* Draw a 3D cube with matrix multiplication. Supposedly the Switch Fuze has some 3D capabilities. I would need a 3D game to go with this I guess.
 
 TO DO:
 Start writing the book part, not just the sample programs.
